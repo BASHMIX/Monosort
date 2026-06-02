@@ -1,0 +1,48 @@
+# ---- Build output ----
+build/
+out/
+bin/
+lib/
+cmake-build-*/
+
+# ---- CMake ----
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+CTestTestfile.cmake
+cmake_install.cmake
+install_manifest.txt
+_deps/
+Testing/
+
+# ---- Visual Studio / VS Code ----
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+enc_temp_folder/
+ipch/
+
+# ---- MSVC build artifacts ----
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.res
+*.tlog
+*.log
+*.manifest.res
+
+# ---- Misc ----
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
